@@ -30,4 +30,4 @@ Evidence-graded house styles, each with a Claude Code plugin that applies it:
 
 ## Elsewhere
 
-[jrnold.me](https://jrnold.me) · [LinkedIn](https://www.linkedin.com/in/jrnold/)
+[jrnold.me](https://jrnold.me) · [LinkedIn](https://www.linkedin.com/in/jrnold/) · [ORCID](https://orcid.org/0000-0001-9953-3904)

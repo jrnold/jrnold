@@ -1,16 +1,33 @@
-## Hi there 👋
+I'm a data scientist in Oakland. I work on experimentation, causal inference,
+and Bayesian statistics, and I've done that work at Instacart and Discord.
 
-<!--
-**jrnold/jrnold** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Current work
 
-Here are some ideas to get you started:
+- [dirt-index](https://github.com/jrnold/dirt-index): ranks decision models by
+  latent skill, using an item response model fit to their Brier scores.
+- [decision-simbench](https://github.com/jrnold/decision-simbench): how well
+  decision models predict the answer shares of human groups on survey questions.
+- [experiment-lib](https://github.com/jrnold/experiment-lib): machine-checked
+  Lean theorems about experiments, covering interference, A/B testing, and
+  design-based inference.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Style guides
+
+Evidence-graded house styles, each with a Claude Code plugin that applies it:
+
+- [plot-style](https://github.com/jrnold/plot-style) for charts
+- [table-style](https://github.com/jrnold/table-style) for data tables
+- [uncertainty-communication](https://github.com/jrnold/uncertainty-communication)
+  for probability words, intervals, and digits
+- [math-notation](https://github.com/jrnold/math-notation) for math in stats,
+  ML, and econometrics
+
+## Open source
+
+- [ggthemes](https://github.com/jrnold/ggthemes): ggplot2 themes, scales, and
+  geoms that reproduce the styles of The Economist, the WSJ, Tufte, and others.
+  On [CRAN](https://cran.r-project.org/package=ggthemes).
+
+## Elsewhere
+
+[jrnold.me](https://jrnold.me) · [LinkedIn](https://www.linkedin.com/in/jrnold/)
